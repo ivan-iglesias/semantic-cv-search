@@ -1,0 +1,35 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.toast
+.build/
+
+# --- Entorno y Secretos ---
+.env
+.env.local
+.env.*.local
+
+# --- Docker ---
+# Generalmente no ignoramos el docker-compose.yml, pero sí los datos persistidos de las BDs
+# Si tus contenedores de Qdrant u Ollama guardan datos en carpetas locales, añádelas aquí:
+qdrant_data/
+ollama_data/
+
+# --- Editores de Código y Sistema ---
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+.DS_Store
+Thumbs.db
